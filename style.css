@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/* elements that start invisible for hero animation */
+.tag,
+.subtitle,
+.line-1,
+.line-2,
+.watch,
+.scroll-text {
+  opacity: 0;
+}
+
+body {
+  background: #111111;
+  color: white;
+}
+
+/* ─── HERO ─────────────────────────────────────── */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8%;
+}
+
+.content {
+  max-width: 500px;
+}
+
+.tag {
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.title {
+  font-size: 72px;
+  line-height: 1;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.title span {
+  display: block;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.scroll-text {
+  margin-top: 40px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.watch-container {
+  position: relative;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.watch-float {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.watch {
+  width: 380px;
+  max-width: 100%;
+}
+
+/* ─── ALL SECTIONS (sticky layout) ─────────────── */
+.all-sections {
+  display: flex;
+  align-items: flex-start;
+}
+
+.watch-sticky-wrapper {
+  flex: 1;
+  position: sticky;
+  top: calc(50vh - 190px);
+  height: fit-content;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* needs explicit height so absolute children are visible */
+.watch-sticky {
+  position: relative;
+  width: 380px;
+  height: 480px;
+}
+
+.screen {
+  width: 380px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+}
+
+.screen-1 {
+  opacity: 1; /* first screen visible by default */
+}
+
+.sections-content {
+  flex: 1;
+}
+
+/* ─── FEATURE SECTIONS ──────────────────────────── */
+.feature-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 0 8%;
+}
+
+.feature-text {
+  max-width: 500px;
+}
+
+.word,
+.word-2,
+.word-3 {
+  display: inline-block;
+  opacity: 0;
+  margin-right: 6px;
+}
+
+.feature-label,
+.feature-label-2,
+.feature-label-3 {
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  opacity: 0;
+}
+
+.feature-title,
+.feature-title-2,
+.feature-title-3 {
+  font-size: 56px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  opacity: 0;
+}
+
+.feature-desc,
+.feature-desc-2,
+.feature-desc-3 {
+  font-size: 18px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.7);
+}
